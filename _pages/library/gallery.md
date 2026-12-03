@@ -107,7 +107,7 @@ ashoka_expo26:
   - image_path: /assets/images/gallery/2026_ashoka_expo-5.jpg
   - image_path: /assets/images/gallery/2026_ashoka_expo-6.jpg
   - image_path: /assets/images/gallery/2026_ashoka_expo-7.jpg
-    excerpt: "Centre Expo, Ashoka University [Dec., 2026]"
+    excerpt: "Centre Expo, Ashoka University [Nov., 2026]"
 
 ---
 
