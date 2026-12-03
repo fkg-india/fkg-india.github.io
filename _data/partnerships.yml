@@ -1,19 +1,27 @@
 support:
+  - image_path: /assets/images/logo/VSAC.png
+    title: Vachani School of Advanced Computing (VSAC), Ashoka University
+    subtitle: Collaboration
+    size: 150px
+    excerpt: "The **Vachani School of Advanced Computing** at Ashoka University aims to advance computer science through interdisciplinary teaching and research. It explores how computational thinking—including algorithms, complexity analysis, artificial intelligence, data-driven models, logic, and systems—can help us understand and solve complex problems. Situated in Ashoka’s liberal arts environment, VSAC connects computing with the natural and social sciences, humanities, and arts, developing programmes and research that address real-world challenges. Its mission is to build a high-quality teaching and learning environment, a strong core and translational research ecosystem, and a practical, ethical approach to innovation that places human progress at its centre."
+    url: "https://www.ashoka.edu.in/vachani-school-of-advanced-computing/"
+    btn_label_1: "About"
+    btn_label_2: "Read More"
+
+  - image_path: /assets/images/logo/CDPC.png
+    title: Centre for Digital Public Commons (CDPC), Ashoka University
+    subtitle: Collaboration
+    size: 150px
+    excerpt: "The **Centre for Digital Public Commons** at Ashoka University is a multidisciplinary centre focused on how shared resources—such as public data, open research, software, cultural works, and digital infrastructure—can be developed and governed for the public good. It studies the technology, policy, access, and governance needed to keep these resources useful and collectively managed, with attention to digital, AI, natural, and cultural commons. CDPC combines foundational research with practical frameworks and tools, policy engagement, and hands-on stewardship to support commons that contribute to democracy, wellbeing, and cultural life."
+    url: "https://cdpc.ifre.org.in/"
+    btn_label_1: "About"
+    btn_label_2: "Read More"
   - image_path: /assets/images/logo/Mphasis Lab - Blue.png
     title: Mphasis AI & Applied Tech Lab at Ashoka
     subtitle: Funding
     size: 150px
     excerpt: "The **Mphasis AI & Applied Tech Lab at Ashoka** is a distinguished collaboration between Mphasis and Ashoka University, exemplifying the synergy of industry and academia. Initiated in 2020, this collaboration has flourished, with the renewal of funding in 2023 underscoring the significance and continued commitment of both institutions to this partnership. The lab prides itself on its interdisciplinary approach, bridging various academic realms to offer a holistic perspective on computational challenges. With students and researchers hailing from diverse disciplines, the lab ensures computational learning remains accessible and impactful. This inclusive approach not only promotes diversity of thought but also encourages students and researchers to fuse their expertise, leading to groundbreaking solutions."
-    url: "https://www.ashoka.edu.in/page/mphasis-lab/"
-    btn_label_1: "About"
-    btn_label_2: "Read More"
-
-  - image_path: /assets/images/about/cdsa.png
-    title: Centre for Data Science and Analytics (CDSA)
-    subtitle: Funding, Collaboration
-    size: 150px
-    excerpt: "The **Centre for Data Science and Analytics (CDSA), Ashoka University** was established in July 2023 with the vision of providing a bridge for all researchers who undertake data-centric research activities at Ashoka University."
-    url: "https://cdsa.ashoka.edu.in/hello/"
+    url: "https://mphasislab.ashoka.edu.in/"
     btn_label_1: "About"
     btn_label_2: "Read More"
 
@@ -22,7 +30,7 @@ support:
     subtitle: Funding, Collaboration
     size: 150px
     excerpt: "The **Koita Centre for Digital Health at Ashoka (KCDH-A)** is an interdisciplinary Centre offering academic and research programmes aimed at advancing Digital Health."
-    url: "https://www.ashoka.edu.in/page/koita-centre-for-digital-health-at-ashoka/"
+    url: "https://kcdha.ashoka.edu.in/"
     btn_label_1: "About"
     btn_label_2: "Read More"
 
@@ -32,5 +40,16 @@ support:
     size: 150px
     excerpt: "The **UC Irvine - Institute for Future Health (IFH)** aims to integrate lifestyle, community, environment, and social factors with clinical knowledge to transform health systems."
     url: "https://futurehealth.uci.edu/"
+    btn_label_1: "About"
+    btn_label_2: "Read More"
+
+
+past:
+  - image_path: /assets/images/about/cdsa.png
+    title: Centre for Data Science and Analytics (CDSA)
+    subtitle: Funding, Collaboration
+    size: 150px
+    excerpt: "The **Centre for Data Science and Analytics (CDSA), Ashoka University** was established in July 2023 with the vision of providing a bridge for all researchers who undertake data-centric research activities at Ashoka University."
+    url: "https://cdsa.ashoka.edu.in/hello/"
     btn_label_1: "About"
     btn_label_2: "Read More"

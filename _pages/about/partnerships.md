@@ -12,3 +12,8 @@ sidebar:
 <div class="section-indent research-question">
   {% include feature_row_custom items=site.data.partnerships.support variant="partnerships" %}
 </div>
+
+<div class="section-indent research-question">
+  Past:
+  {% include feature_row_custom items=site.data.partnerships.past variant="partnerships" %}
+</div>

@@ -22,7 +22,7 @@ header:
 
 
   - label: "<i class='fas fa-download'></i> Download Lab Poster"
-    url: "/assets/resources/Poster_FCL.pdf"
+    url: "/assets/resources/Poster_FCL_2026.pdf"
 
   - label: "<i class='fas fa-user-graduate'></i> Internship Opportunities"
     url: "/connect/"

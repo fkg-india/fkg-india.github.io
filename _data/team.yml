@@ -73,21 +73,21 @@ r_and_d:
     btn_label_1: "About"
     btn_label_2: "Profile"
 
-  - image_path: /assets/images/people/sana.jpeg
-    title: Dr. Sana Ahmed
-    subtitle: Postdoctoral Research Fellow
-    size: 150px
-    excerpt: "**Sana Ahmed is a public health nutrition researcher with expertise in nutrition snd metabolic health research. She holds a Ph.D. in Food & Nutrition from the University of Delhi, where her doctoral research examined the influence of low birth weight on insulin sensitivity and β-cell function in adolescents. She is currently a Postdoctoral Fellow at the Koita Centre for Digital Health, Ashoka University. <br> Her expertise spans dietary assessment methodologies, metabolic health evaluation, and public health data analysis of large datasets using STATA and R. She has worked collaboratively with international researchers and institutions across Asia, Africa, Europe, and the United States on projects related to diabetes, malnutrition, and cardiovascular risk, authored several peer-reviewed publications, and presented her research at international conferences.  She is passionate about contributing to meaningful research in nutrition, food systems, and the prevention of diabetes and other chronic diseases.**"
-    url: "https://www.linkedin.com/in/sana-ahmed-739b99121/"
-    btn_label_1: "About"
-    btn_label_2: "Profile"
-
   - image_path: /assets/images/people/manish_yadav.jpg
     title: Manish Yadav
     subtitle: Software Developer
     size: 150px
     excerpt: "**TBD**"
     url: "https://www.ashoka.edu.in/profile/manish-yadav/"
+    btn_label_1: "About"
+    btn_label_2: "Profile"
+
+  - image_path: /assets/images/people/dola_kalyan.jpg
+    title: Dola Kalyan
+    subtitle: Research Coordinator
+    size: 150px
+    excerpt: "**Dola Kalyan** is an interdisciplinary nutrition researcher who brings together public health nutrition, food science, and AI-driven food intelligence. He is a Research Coordinator at the Koita Centre for Digital Health, Ashoka University (KCDH-A), where he works on public health nutrition and computational biology with Prof. Geeta Trilok-Kumar. He holds an M.Sc. in Applied Nutrition from ICMR-National Institute of Nutrition, Hyderabad. Before Ashoka, he worked with the Food Safety Division at ICMR-National Institute of Nutrition on the GCRF Action Against Stunting Hub. He then joined ICAR-National Meat Research Institute as a Young Professional II on a National Fellow project, developing lateral flow immunoassays for meat species identification and food fraud detection. His industry work includes personalised nutrition algorithms at xNARA and food product and nutrition intelligence at NatFirst, the team behind the TruthIn app and the AttrIQ product-attribute engine. His expertise covers clinical and public health nutrition, cohort studies, food microbiology, immunoassay development, molecular techniques, scientific writing, and AI-based automation. He is certified in ICH Good Clinical Practice E6(R3) and in AI automation with Claude. Dola is passionate about using evidence, data, and AI to make food information more transparent and trustworthy, so that people in India can make healthier choices."
+    url: "https://www.linkedin.com/in/dola-kalyan/"
     btn_label_1: "About"
     btn_label_2: "Profile"
 
@@ -174,14 +174,33 @@ collaborators:
     btn_label_2: "Profile"
 
 alumni:
-- image_path: /assets/images/people/yamini.jpg
-  title: Dr. Yamini Gusain
-  subtitle: Medical, Public Health, and Digital Health Expert
-  size: 150px
-  excerpt: "TBD"
-  url: "https://www.linkedin.com/in/yamini-gusain-470a09ab/"
-  btn_label_1: "About"
-  btn_label_2: "Profile"
+  - image_path: /assets/images/people/yamini.jpg
+    title: Dr. Yamini Gusain
+    subtitle: Public Health and Nutrition Researcher
+    size: 150px
+    excerpt: "TBD"
+    url: "https://www.linkedin.com/in/yamini-gusain-470a09ab/"
+    btn_label_1: "About"
+    btn_label_2: "Profile"
+
+  - image_path: /assets/images/people/sana.jpeg
+    title: Dr. Sana Ahmed
+    subtitle: Public Health and Nutrition Researcher
+    size: 150px
+    excerpt: "**Sana Ahmed is a public health nutrition researcher with expertise in nutrition snd metabolic health research. She holds a Ph.D. in Food & Nutrition from the University of Delhi, where her doctoral research examined the influence of low birth weight on insulin sensitivity and β-cell function in adolescents. She is currently a Postdoctoral Fellow at the Koita Centre for Digital Health, Ashoka University. <br> Her expertise spans dietary assessment methodologies, metabolic health evaluation, and public health data analysis of large datasets using STATA and R. She has worked collaboratively with international researchers and institutions across Asia, Africa, Europe, and the United States on projects related to diabetes, malnutrition, and cardiovascular risk, authored several peer-reviewed publications, and presented her research at international conferences.  She is passionate about contributing to meaningful research in nutrition, food systems, and the prevention of diabetes and other chronic diseases.**"
+    url: "https://www.linkedin.com/in/sana-ahmed-739b99121/"
+    btn_label_1: "About"
+    btn_label_2: "Profile"
+
+alumni1:
+  - image_path: /assets/images/people/sana.jpeg
+    title: Dr. Sana Ahmed
+    subtitle: Public Health and Nutrition Expert
+    size: 150px
+    excerpt: "**Sana Ahmed is a public health nutrition researcher with expertise in nutrition snd metabolic health research. She holds a Ph.D. in Food & Nutrition from the University of Delhi, where her doctoral research examined the influence of low birth weight on insulin sensitivity and β-cell function in adolescents. She is currently a Postdoctoral Fellow at the Koita Centre for Digital Health, Ashoka University. <br> Her expertise spans dietary assessment methodologies, metabolic health evaluation, and public health data analysis of large datasets using STATA and R. She has worked collaboratively with international researchers and institutions across Asia, Africa, Europe, and the United States on projects related to diabetes, malnutrition, and cardiovascular risk, authored several peer-reviewed publications, and presented her research at international conferences.  She is passionate about contributing to meaningful research in nutrition, food systems, and the prevention of diabetes and other chronic diseases.**"
+    url: "https://www.linkedin.com/in/sana-ahmed-739b99121/"
+    btn_label_1: "About"
+    btn_label_2: "Profile"
 
 monsoon25_present_interns:
   - title: Nilesh Gupta
@@ -302,25 +321,25 @@ summer26_nptel:
   - title: Siddhesh Nadkarni
     subtitle: ""
     image_path: /assets/images/students/siddhesh_nadkarni.png
-    project: ""
+    project: "Multilingual Recipe Mining and Translation for Scalable Food Knowledge Graph Construction"
     layout: thesis
   
   - title: Somyadip Ghosh
     subtitle: ""
-    image_path: /assets/images/students/somyadip_ghosh.png
-    project: ""
+    image_path: /assets/images/students/somyadip.jpg
+    project: "Multilingual Recipe Mining and Translation for Scalable Food Knowledge Graph Construction"
     layout: thesis
 
   - title: Tamanash Batabyal
     subtitle: ""
     image_path: /assets/images/students/tamanash_batabyal.jpeg
-    project: ""
+    project: "Multilingual Recipe Mining and Translation for Scalable Food Knowledge Graph Construction"
     layout: thesis
   
   - title: Aslesha SU
     subtitle: ""
     image_path: /assets/images/students/aslesha_su.jpeg
-    project: ""
+    project: "Multilingual Recipe Mining and Translation for Scalable Food Knowledge Graph Construction"
     layout: thesis
 
 spring26_thesis:

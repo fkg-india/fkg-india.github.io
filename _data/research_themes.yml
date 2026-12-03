@@ -14,7 +14,7 @@ knowledge_graph:
     subtitle: "Design and deployment of an intelligent interface for querying and exploring the Indian Food Knowledge Graph"
     image_caption: "fcl@ashoka"
   
-  - image_path: /assets/images/research/interoperability.png
+  - image_path: /assets/images/research/interoperability.jpeg
     title: "Global Interoperability"
     subtitle: "Development of an interoperable framework for seamless integration of Knowledge Graphs"
     image_caption: "adobe stock"
@@ -24,7 +24,7 @@ knowledge_graph:
     subtitle: "Combining expert insights, crowdsourced contributions, and automated processes for continuous refinement and accuracy of the Knowledge Graph"
     image_caption: "wallpaperaccess"
 
-  - image_path: /assets/images/research/internet_videos.png
+  - image_path: /assets/images/research/internet_videos.jpeg
     title: "Recipe Curation from Internet Videos"
     subtitle: "Mining and curation of multilingual recipe data using speech to text conversion from Indian cooking videos on platforms like YouTube"
     image_caption: "freepik"
@@ -35,12 +35,12 @@ dietary_health:
     subtitle: "Studying the determinants of health and well-being at Ashoka University"
     image_caption: "wallpaperaccess"
   
-  - image_path: /assets/images/research/pfm_dall-e.png
+  - image_path: /assets/images/research/pfm_dall-e.jpeg
     title: "Personal Food Model"
     subtitle: "Developing individualized food models by integrating nutritional data, health metrics, and personal preferences for better dietary decisions"
     image_caption: "dall-e"
   
-  - image_path: /assets/images/research/eating_disorders.png
+  - image_path: /assets/images/research/eating_disorders.jpeg
     title: "Studying Eating Disorders"
     subtitle: "Analyzing behavioral patterns, digital footprints, and health indicators to understand and support early detection of eating disorders"
     image_caption: "kidzworld"
@@ -117,7 +117,7 @@ food_atlas:
     subtitle: "Curating the vast yet underrepresented, undocumented, and digitally low-resource Indian culinary knowledge to foster equitable and sustainable food systems"
     image_caption: "karya"
 
-  - image_path: /assets/images/research/beyond_fkg.png
+  - image_path: /assets/images/research/beyond_fkg.jpg
     title: "Beyond the Knowledge Graph"
     subtitle: "Leveraging FKG.in to explore and develop potential applications that build on top of the Knowledge Graph"
     image_caption: "uci futurehealth"
@@ -133,7 +133,7 @@ food_systems:
     subtitle: "Mapping the journey of Indian food from agricultural production to consumer consumption"
     image_caption: "ninjacart"
 
-  - image_path: /assets/images/research/food_policy.png
+  - image_path: /assets/images/research/food_policy.jpeg
     title: "Indian Food Safety and Food Policies"
     subtitle: "Analyzing regulatory frameworks, safety protocols, and their impact on public health in the context of Indian food"
     image_caption: "philabundance"
@@ -159,17 +159,17 @@ knowledge_dissemination:
     subtitle: "Designing a dynamic, user-centered system to guide individuals in making informed health and lifestyle decisions over time"
     image_caption: "uci futurehealth"
 
-  - image_path: /assets/images/research/chat-eng.png
+  - image_path: /assets/images/research/chat-eng.jpg
     title: "Natural Language Interface (English)"
     subtitle: "Developing a user-friendly interface for interacting with food-related datasets and applications using natural language"
     image_caption: "learn.g2"
 
-  - image_path: /assets/images/research/chat-multilingual.png
+  - image_path: /assets/images/research/chat-multilingual.jpeg
     title: "Vernacular Language Interface"
     subtitle: "Building interfaces that support Indian vernacular languages in both speech and text formats"
     image_caption: "av-eks-lekhak"
 
-  - image_path: /assets/images/research/conversational.png
+  - image_path: /assets/images/research/conversational.jpeg
     title: "Conversational Interface"
     subtitle: "Creating conversational AI systems that enable interaction with food computing technologies via OpenCHA and Large Language Models (LLMs)"
     image_caption: "contactcenterpipeline"

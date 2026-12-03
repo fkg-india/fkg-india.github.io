@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "<p style='font-size: 0.8em;'>Demo</p>"
-permalink: /projects/demo/
+title: "<p style='font-size: 0.8em;'>Multimodal Food</p>"
+permalink: /projects/multimodal-food/
 toc: false
 sidebar:
   nav: sidebar

@@ -6,14 +6,10 @@ main:
   - title: "Research"
     url: "/research/"
     description: "Learn about research themes, contributions, and impact"
-  
-  - title: "Events"
-    url: "/events/"
-    description: "Get to know about the recent events"
-
-  - title: "News"
-    url: "/news/"
-    description: "Stay updated with the latest news"
+ 
+  - title: "Highlights & News"
+    url: "/highlights/"
+    description: "Stay updated with the latest news on events, achievements, and projects"
 
   - title: "Team"
     url: "/about/team/"
@@ -34,10 +30,12 @@ sidebar:
 
   - title: "Projects"
     children:
-      - title: "FKG.in"
+      - title: "Knowledge Graph"
         url: "/projects/fkg-in/"
-      - title: "Demo"
-        url: "/projects/demo/"
+      - title: "Multimodal Food"
+        url: "/projects/multimodal-food/"
+      - title: "Agrifood Systems"
+        url: "/projects/agrifood-systems/"
 
   - title: "Library"
     children:

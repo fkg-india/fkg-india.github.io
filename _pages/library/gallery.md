@@ -18,10 +18,10 @@ bdbio24:
     excerpt: "Big Data Algorithms for Biology (BDBio) Symposium hosted at Indian Institute of Science (IISc), Bangalore [May 2024]"
 
 ashoka_expo24:
-  - image_path: /assets/images/gallery/ashoka_expo-1.jpg
-  - image_path: /assets/images/gallery/ashoka_expo-2.jpeg
+  - image_path: /assets/images/gallery/2024_ashoka_expo-1.jpg
+  - image_path: /assets/images/gallery/2024_ashoka_expo-2.jpg
     excerpt: "Centre Expo, Ashoka University [Dec., 2024]"
-  - image_path: /assets/images/gallery/ashoka_expo-3.jpg
+  - image_path: /assets/images/gallery/2024_ashoka_expo-3.jpg
 
 icpr2024:
   - image_path: /assets/images/gallery/icpr-1.jpg
@@ -59,8 +59,8 @@ mmfood25:
     excerpt: "1st International Workshop on Multi-modal Food Computing (MMFood'25) in conjunction with the 33rd ACM International Conference on Multimedia (ACMMM25), Dublin (IE) [Oct. 2025]"
 
 ashoka_expo25:
-  - image_path: /assets/images/gallery/ashoka_expo25-1.jpg
-  - image_path: /assets/images/gallery/ashoka_expo25-2.jpg
+  - image_path: /assets/images/gallery/2025_ashoka_expo-1.jpg
+  - image_path: /assets/images/gallery/2025_ashoka_expo-2.jpg
     excerpt: "Centre Expo, Ashoka University [Nov., 2025]"
 
 ramesh_ashoka25:
@@ -93,9 +93,25 @@ iairo26:
   - image_path: /assets/images/gallery/iairo-3.jpeg
   - image_path: /assets/images/gallery/iairo-4.jpeg
     excerpt: "Digital Twins for Planetary Health Workshop, IIT Gandhinagar (IN) [Sept. 2026]"
+
+iit_ropar26:
+  - image_path: /assets/images/gallery/2026_iitropar-1.jpg
+  - image_path: /assets/images/gallery/2026_iitropar-2.jpg
+  - image_path: /assets/images/gallery/2026_iitropar-3.jpg
+    excerpt: "4th International Conference on Agriculture-Centric Computation, IIT Ropar [Nov., 2026]"
+
+ashoka_expo26:
+  - image_path: /assets/images/gallery/2026_ashoka_expo-1.jpg
+  - image_path: /assets/images/gallery/2026_ashoka_expo-2.jpg
+  - image_path: /assets/images/gallery/2026_ashoka_expo-4.jpg
+  - image_path: /assets/images/gallery/2026_ashoka_expo-5.jpg
+  - image_path: /assets/images/gallery/2026_ashoka_expo-6.jpg
+  - image_path: /assets/images/gallery/2026_ashoka_expo-7.jpg
+    excerpt: "Centre Expo, Ashoka University [Dec., 2026]"
+
 ---
 
-{% assign gallery_sets = "iairo26,faf26,infuse25,ramesh_ashoka25,ashoka_expo25,mmfood25,summer25,brf25,icpr_zoom2024,icpr2024,ashoka_expo24,bdbio24" | split: "," %}
+{% assign gallery_sets = "ashoka_expo26,iit_ropar26,iairo26,faf26,infuse25,ramesh_ashoka25,ashoka_expo25,mmfood25,summer25,brf25,icpr_zoom2024,icpr2024,ashoka_expo24,bdbio24" | split: "," %}
 
 <div class="gallery-page">
 

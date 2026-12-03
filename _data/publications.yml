@@ -1,3 +1,18 @@
+- title: "A Semantic Hierarchy Aware Curriculum Learning for Food Detection in Indian Thali Images (Accepted)"
+  year: 2026
+  authors: "Soumen Paul • Lipika Dey • Yamini Gussain • Geeta Trilok Kumar • Partha Pratim Das"
+  conference: "Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP 2026) (Kolkata, India)"
+  tags: ["ICVGIP"]
+  primary_track:  multimodal_food
+  
+
+- title: "Seeing the Thali: Portion and Calorie Estimation for Indian Cuisine (Non-archival)"
+  year: 2026
+  authors: "Saransh Kumar Gupta • Akshadha Sharma • Lipika Dey • Partha Pratim Das • Ramesh Jain"
+  conference: "Asian Conference on Computer Vision (ACCV 2026): Multimodal AI for Dietary Intelligence, Management, and Assessment Workshop Proceedings (Osaka, Japan)"
+  tags: ["ACCV", "MADIMA"]
+  primary_track:  multimodal_food
+
 - title: "What Constitutes Food Similarity? Visual Representations and Retrieval in Indian Cuisine"
   year: 2026
   authors: "Saransh Kumar Gupta • Akshadha Sharma • Lipika Dey • Partha Pratim Das • Ramesh Jain"
